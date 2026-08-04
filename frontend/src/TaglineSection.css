@@ -1,77 +1,197 @@
+/* ===========================
+   Tagline Card
+=========================== */
+
 .tagline-card {
-  background: linear-gradient(135deg, rgba(255,255,255,.98), rgba(248,250,252,.96));
-  border: 1px solid rgba(255,255,255,.6);
-  border-radius: 16px;
-  box-shadow: 0 8px 24px rgba(0,0,0,.08);
-  padding: 24px;
-  backdrop-filter: blur(8px);
-  text-align: center;
-  position: relative;
-  overflow: hidden;
+    position: relative;
+    overflow: hidden;
+
+    background: #ffffff;
+
+    border: 1px solid rgb(210, 220, 182);
+    border-radius: 22px;
+
+    padding: 2rem;
+
+    box-shadow:
+        0 10px 30px rgba(119,136,115,.10),
+        0 4px 10px rgba(119,136,115,.06);
+
+    transition: all .35s ease;
 }
 
+.tagline-card:hover {
+
+    transform: translateY(-6px);
+
+    border-color: rgb(161,188,152);
+
+    box-shadow:
+        0 18px 40px rgba(161,188,152,.25);
+}
+
+/* Accent Line */
+
 .tagline-card::before {
-  content: '';
-  position: absolute;
-  top: 0;
-  left: 0;
-  right: 0;
-  height: 3px;
-  background: linear-gradient(90deg, #667eea, #764ba2, #f59e0b);
-  border-radius: 16px 16px 0 0;
+
+    content: "";
+
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 5px;
+
+    background: linear-gradient(
+        90deg,
+        rgb(119,136,115),
+        rgb(161,188,152),
+        rgb(210,220,182)
+    );
+}
+
+/* ===========================
+   Content
+=========================== */
+
+.tagline-content {
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 18px;
+
+    text-align: center;
 }
 
 .tagline-content h3 {
-  margin: 0 0 12px;
-  font-size: 22px;
-  font-weight: 700;
-  background: linear-gradient(135deg, #667eea, #764ba2);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  letter-spacing: 0.5px;
+
+    margin: 0;
+
+    font-size: 1.7rem;
+    font-weight: 700;
+
+    color: rgb(119,136,115);
+
+    letter-spacing: -.3px;
 }
 
 .tagline-content p {
-  margin: 0 0 20px;
-  color: #6b7280;
-  font-size: 15px;
-  line-height: 1.6;
-  max-width: 320px;
-  margin-left: auto;
-  margin-right: auto;
-  font-style: italic;
+
+    margin: 0;
+
+    max-width: 360px;
+
+    color: rgb(119,136,115);
+
+    opacity: .8;
+
+    font-size: .96rem;
+
+    line-height: 1.8;
 }
+
+/* ===========================
+   Company Badge
+=========================== */
 
 .company-badge {
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  gap: 8px;
-  padding: 12px 20px;
-  background: rgba(249,250,251,.7);
-  border: 1px solid rgba(229,231,235,.5);
-  border-radius: 12px;
-  margin: 0 auto;
-  max-width: fit-content;
-  box-shadow: 0 2px 8px rgba(0,0,0,.04);
+
+    display: inline-flex;
+
+    align-items: center;
+    justify-content: center;
+
+    gap: .7rem;
+
+    margin-top: 8px;
+
+    padding: .9rem 1.3rem;
+
+    border-radius: 14px;
+
+    background: rgb(241,243,224);
+
+    border: 1px solid rgb(210,220,182);
+
+    transition: .3s ease;
 }
 
+.company-badge:hover {
+
+    background: rgb(210,220,182);
+
+    border-color: rgb(161,188,152);
+
+    transform: scale(1.02);
+}
+
+/* ===========================
+   Optional Text
+=========================== */
+
 .powered-by {
-  font-size: 12px;
-  color: #9ca3af;
-  font-weight: 500;
-  text-transform: uppercase;
-  letter-spacing: 0.5px;
+
+    font-size: .72rem;
+
+    text-transform: uppercase;
+
+    letter-spacing: .08em;
+
+    color: rgb(119,136,115);
+
+    opacity: .7;
 }
 
 .company-name {
-  font-size: 18px;
-  font-weight: 800;
-  background: linear-gradient(135deg, #f59e0b, #d97706);
-  -webkit-background-clip: text;
-  -webkit-text-fill-color: transparent;
-  background-clip: text;
-  letter-spacing: 0.5px;
-  text-transform: uppercase;
+
+    font-size: 1rem;
+
+    font-weight: 700;
+
+    color: rgb(119,136,115);
+}
+
+/* ===========================
+   Responsive
+=========================== */
+
+@media (max-width:768px){
+
+    .tagline-card{
+
+        padding:1.5rem;
+        border-radius:18px;
+    }
+
+    .tagline-content h3{
+
+        font-size:1.4rem;
+    }
+
+    .tagline-content p{
+
+        max-width:100%;
+        font-size:.92rem;
+    }
+
+    .company-badge{
+
+        width:100%;
+    }
+
+}
+
+@media (max-width:480px){
+
+    .tagline-card{
+
+        padding:1.2rem;
+    }
+
+    .tagline-content h3{
+
+        font-size:1.2rem;
+    }
+
 }
