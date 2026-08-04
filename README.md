@@ -1,13 +1,6 @@
-# 💰 Expense Tracker
+# 💰 Products Inventory API
 
-A full-stack web application for tracking personal income and expenses. The application enables users to manage financial transactions, monitor spending habits, and maintain an organized record of their finances through a secure and intuitive interface.
-
----
-
-## Overview
-
-Expense Tracker is designed to simplify personal financial management by providing a centralized platform for recording, categorizing, and analyzing transactions. The application supports secure user authentication, complete transaction management, and a dashboard that provides meaningful financial insights.
-
+A simple and beginner-friendly REST API built with FastAPI for managing product inventory. This project demonstrates the fundamentals of building APIs using FastAPI, including CRUD operations, request validation with Pydantic, and interactive API documentation.
 ---
 ## 📌 Features
 
