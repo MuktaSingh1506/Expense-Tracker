@@ -1,9 +1,14 @@
-# 🚀 FastAPI Demo – Products Inventory API
+# 💰 Expense Tracker
 
-A simple and beginner-friendly REST API built with **FastAPI** for managing product inventory. This project demonstrates the fundamentals of building APIs using FastAPI, including CRUD operations, request validation with Pydantic, and interactive API documentation.
+A full-stack web application for tracking personal income and expenses. The application enables users to manage financial transactions, monitor spending habits, and maintain an organized record of their finances through a secure and intuitive interface.
 
 ---
 
+## Overview
+
+Expense Tracker is designed to simplify personal financial management by providing a centralized platform for recording, categorizing, and analyzing transactions. The application supports secure user authentication, complete transaction management, and a dashboard that provides meaningful financial insights.
+
+---
 ## 📌 Features
 
 * Welcome endpoint
@@ -11,7 +16,7 @@ A simple and beginner-friendly REST API built with **FastAPI** for managing prod
 * Retrieve a product by its ID
 * Create a new product
 * Automatic request validation using Pydantic
-* Interactive API documentation with Swagger UI and ReDoc
+* Interactive API documentation with Swagger UI 
 * Lightweight and easy-to-understand project structure
 
 ---
@@ -27,58 +32,28 @@ A simple and beginner-friendly REST API built with **FastAPI** for managing prod
 
 ## 📁 Project Structure
 
-```text
-invoTrack/
+```text id="jx1u4g"
+expense-tracker/
 │
-├── main.py              # FastAPI application and API endpoints
-├── models.py            # Pydantic data models
-├── .gitignore
-├── requirements.txt
-└── README.md
-```
+├── backend/
+│   ├── main.py
+│   ├── database.py
+│   ├── models.py
+│   ├── database_models.py
+│
+├── frontend/
+│   ├── public/
+│   ├── src/
+│   ├── package.json
+│   └── vite.config.js
+│
+├── README.md
+└── .gitignore
+``
 
 ---
 
-## ⚙️ Installation
-
-### 1. Clone the repository
-
-```bash
-git clone https://github.com/navinreddy20/fastapi-demo.git
-cd fastapi-demo
-```
-
-### 2. Create a virtual environment
-
-#### Windows (PowerShell)
-
-```bash
-python -m venv myenv
-.\myenv\Scripts\Activate.ps1
-```
-
-#### Linux / macOS
-
-```bash
-python3 -m venv myenv
-source myenv/bin/activate
-```
-
-### 3. Install dependencies
-
-```bash
-pip install fastapi uvicorn
-```
-
-or if a requirements file is available:
-
-```bash
-pip install -r requirements.txt
-```
-
----
-
-## ▶️ Run the Application
+## ⚙️▶️ Run the Application
 
 ```bash
 uvicorn main:app --reload
@@ -99,7 +74,6 @@ FastAPI automatically generates API documentation.
 | Documentation | URL                         |
 | ------------- | --------------------------- |
 | Swagger UI    | http://127.0.0.1:8000/docs  |
-| ReDoc         | http://127.0.0.1:8000/redoc |
 
 ---
 
@@ -144,35 +118,6 @@ FastAPI automatically generates API documentation.
 }
 ```
 
----
-
-## 🧪 Example cURL Commands
-
-### Get All Products
-
-```bash
-curl http://localhost:8000/products/
-```
-
-### Get Product by ID
-
-```bash
-curl http://localhost:8000/products/1
-```
-
-### Create Product
-
-```bash
-curl -X POST http://localhost:8000/products/ \
--H "Content-Type: application/json" \
--d '{
-"id":5,
-"name":"Monitor",
-"description":"4K Monitor",
-"price":299.99,
-"quantity":15
-}'
-```
 
 ---
 
@@ -186,44 +131,13 @@ curl -X POST http://localhost:8000/products/ \
 | price       | Float   | Product price             |
 | quantity    | Integer | Available stock quantity  |
 
----
-
-## 📚 Learning Objectives
-
-This project demonstrates:
-
-* Building REST APIs using FastAPI
-* API routing
-* Path parameters
-* Request body validation
-* Pydantic models
-* Automatic OpenAPI documentation
-* Running an ASGI application with Uvicorn
-
----
 
 ## 🚀 Future Improvements
 
-* ✅ Update product endpoint (PUT)
-* ✅ Delete product endpoint (DELETE)
-* ✅ PostgreSQL integration
-* ✅ SQLAlchemy ORM
 * ✅ Authentication with JWT
 * ✅ Pagination and filtering
 * ✅ Docker support
 * ✅ Unit testing with Pytest
-
----
-
-## 🤝 Contributing
-
-Contributions are welcome! Feel free to fork the repository, create a feature branch, and submit a pull request.
-
----
-
-## 📄 License
-
-This project is intended for learning and educational purposes.
 
 ---
 
