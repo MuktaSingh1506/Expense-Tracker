@@ -1,6 +1,6 @@
 # 💰 Products Inventory API
 
-A simple and beginner-friendly REST API built with FastAPI for managing product inventory. This project demonstrates the fundamentals of building APIs using FastAPI, including CRUD operations, request validation with Pydantic, and interactive API documentation.
+* **A simple and beginner-friendly REST API built with FastAPI for managing product inventory. This project demonstrates the fundamentals of building APIs using FastAPI, including CRUD operations, request validation with Pydantic, and interactive API documentation.**
 ---
 ## 📌 Features
 
